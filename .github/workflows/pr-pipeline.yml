@@ -7,8 +7,8 @@ on:
       - main
 
 jobs:
-  CLI:
-    uses: ./.github/workflows/cli.yml
+  CI:
+    uses: ./.github/workflows/ci.yml
   
   # Labeler:
   #   permissions:

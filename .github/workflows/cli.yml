@@ -1,4 +1,4 @@
-name: CLI
+name: CI
 
 on:
   workflow_call:
@@ -17,7 +17,7 @@ on:
         default: true
 
 jobs:
-  cli:
+  ci:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

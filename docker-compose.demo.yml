@@ -1,0 +1,9 @@
+services:
+  crm:
+    build:
+      context: .
+      args:
+        VITE_API_URL: ${VITE_API_URL}
+        VITE_NODE_ENV: ${VITE_NODE_ENV}
+    ports:
+      - 3000:80
